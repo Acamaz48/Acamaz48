@@ -31,7 +31,7 @@
 
 ## 🎉 Sobre mim
 
-Concluí a graduação em Engenharia da Computação no IBMEC Barra (2023–2026), com colação de grau em março de 2027. Sou apaixonado por tecnologia, desenvolvimento de software e inovação.
+Concluí a graduação em Engenharia da Computação no IBMEC Barra (2023–2026). Sou apaixonado por tecnologia, desenvolvimento de software e inovação.
 
 Minha experiência combina projetos acadêmicos e desenvolvimento de soluções tecnológicas para problemas reais.
 
