@@ -19,10 +19,10 @@
 
 ## 🕰️ Minha trajetória
 
-- 🚀 **2022** — Início da graduação em Engenharia da Computação no IBMEC.
+- 🚀 **2023** — Início da graduação em Engenharia da Computação no IBMEC.
 - 🐍 **2023** — Primeiros projetos com Python e análise de dados.
 - 💡 **2024** — Aprofundamento em Inteligência Artificial, Power BI e desenvolvimento de software.
-- 💼 **Setembro/2025** — Início da experiência profissional na Vivere Entretenimento.
+- 💼 **Agosto/2025** — Início da experiência profissional na Vivere Entretenimento.
 - 🥇 **Outubro/2025** — Vencedor de Hackathon no IBMEC.
 - 🏅 **Novembro/2025** — Reconhecimento acadêmico com menção honrosa.
 - 🤖 **2026** — Desenvolvimento do TCC em visão computacional e monitoramento de fadiga.
@@ -31,7 +31,7 @@
 
 ## 🎉 Sobre mim
 
-Sou estudante de Engenharia da Computação no IBMEC Barra, apaixonado por tecnologia, desenvolvimento de software e inovação.
+Concluí a graduação em Engenharia da Computação no IBMEC Barra (2023–2026), com colação de grau em março de 2027. Sou apaixonado por tecnologia, desenvolvimento de software e inovação.
 
 Minha experiência combina projetos acadêmicos e desenvolvimento de soluções tecnológicas para problemas reais.
 
@@ -48,7 +48,7 @@ Minha experiência combina projetos acadêmicos e desenvolvimento de soluções 
 
 ### 🏢 Vivere Entretenimento
 
-**Desenvolvimento de Software | Setembro/2025 – Atualmente**
+**Desenvolvimento de Software | Agosto/2025 – Atualmente**
 
 Atuação no desenvolvimento de soluções tecnológicas para otimização de processos internos e gestão operacional da empresa.
 
